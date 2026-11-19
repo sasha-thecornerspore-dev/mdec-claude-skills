@@ -1,0 +1,19 @@
+{
+  "name": "thecornerspore",
+  "owner": {
+    "name": "Alexander Mitriache",
+    "url": "https://github.com/sasha-thecornerspore-dev"
+  },
+  "metadata": {
+    "description": "Claude Code plugins from thecornerspore.dev"
+  },
+  "plugins": [
+    {
+      "name": "mdec-filing-assistant",
+      "source": "./plugins/mdec-filing-assistant",
+      "description": "Maryland MDEC e-filing skills: build a File & Serve draft envelope (never submits) and harvest a full Case Search docket.",
+      "version": "0.1.0",
+      "category": "legal"
+    }
+  ]
+}

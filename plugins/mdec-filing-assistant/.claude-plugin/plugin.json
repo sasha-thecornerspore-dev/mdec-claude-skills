@@ -1,0 +1,14 @@
+{
+  "name": "mdec-filing-assistant",
+  "displayName": "MDEC Filing Assistant",
+  "version": "0.1.0",
+  "description": "Skills for Maryland MDEC e-filing: load a File & Serve draft envelope from a folder of PDFs (never submits), and download and catalog a full Case Search docket. Drives your own logged-in browser; no credentials are handled.",
+  "author": {
+    "name": "Alexander Mitriache",
+    "url": "https://github.com/sasha-thecornerspore-dev"
+  },
+  "homepage": "https://github.com/sasha-thecornerspore-dev/mdec-claude-skills",
+  "repository": "https://github.com/sasha-thecornerspore-dev/mdec-claude-skills",
+  "license": "MIT",
+  "keywords": ["maryland", "mdec", "e-filing", "odyssey", "court", "legal", "docket"]
+}
